@@ -1,0 +1,219 @@
+{
+  "requests": [
+    {
+      "updateSheetProperties": {
+        "properties": {
+          "sheetId": 0,
+          "title": "Review",
+          "gridProperties": {
+            "rowCount": 2500,
+            "columnCount": 26
+          }
+        },
+        "fields": "title,gridProperties(rowCount,columnCount)"
+      }
+    },
+    {
+      "addSheet": {
+        "properties": {
+          "sheetId": 1,
+          "title": "Overview",
+          "gridProperties": {
+            "rowCount": 2500,
+            "columnCount": 26
+          }
+        }
+      }
+    },
+    {
+      "addSheet": {
+        "properties": {
+          "sheetId": 2,
+          "title": "Catalogue",
+          "gridProperties": {
+            "rowCount": 2500,
+            "columnCount": 26
+          }
+        }
+      }
+    },
+    {
+      "addSheet": {
+        "properties": {
+          "sheetId": 3,
+          "title": "Changes",
+          "gridProperties": {
+            "rowCount": 2500,
+            "columnCount": 26
+          }
+        }
+      }
+    },
+    {
+      "addSheet": {
+        "properties": {
+          "sheetId": 4,
+          "title": "Simulation",
+          "gridProperties": {
+            "rowCount": 2500,
+            "columnCount": 26
+          }
+        }
+      }
+    },
+    {
+      "addSheet": {
+        "properties": {
+          "sheetId": 5,
+          "title": "Validation",
+          "gridProperties": {
+            "rowCount": 2500,
+            "columnCount": 26
+          }
+        }
+      }
+    },
+    {
+      "addSheet": {
+        "properties": {
+          "sheetId": 6,
+          "title": "Categories",
+          "gridProperties": {
+            "rowCount": 2500,
+            "columnCount": 26
+          }
+        }
+      }
+    },
+    {
+      "addSheet": {
+        "properties": {
+          "sheetId": 7,
+          "title": "Predictions",
+          "gridProperties": {
+            "rowCount": 2500,
+            "columnCount": 26
+          }
+        }
+      }
+    },
+    {
+      "addSheet": {
+        "properties": {
+          "sheetId": 8,
+          "title": "Prompts",
+          "gridProperties": {
+            "rowCount": 2500,
+            "columnCount": 26
+          }
+        }
+      }
+    },
+    {
+      "addSheet": {
+        "properties": {
+          "sheetId": 9,
+          "title": "Previous",
+          "gridProperties": {
+            "rowCount": 2500,
+            "columnCount": 26
+          }
+        }
+      }
+    },
+    {
+      "addSheet": {
+        "properties": {
+          "sheetId": 10,
+          "title": "Staging",
+          "gridProperties": {
+            "rowCount": 2500,
+            "columnCount": 26
+          }
+        }
+      }
+    },
+    {
+      "updateCells": {
+        "start": {
+          "sheetId": 2,
+          "rowIndex": 0,
+          "columnIndex": 0
+        },
+        "rows": [
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "UPC"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "Title"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "Price GBP"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "Stars"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "Source category"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "In stock"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "Description"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "URL"
+                }
+              }
+            ]
+          }
+        ],
+        "fields": "userEnteredValue"
+      }
+    },
+    {
+      "updateCells": {
+        "start": {
+          "sheetId": 5,
+          "rowIndex": 0,
+          "columnIndex": 0
+        },
+        "rows": [
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "Last complete scan"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "Result"
+                }
+              }
+            ]
+          }
+        ],
+        "fields": "userEnteredValue"
+      }
+    }
+  ]
+}
