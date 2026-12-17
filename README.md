@@ -4,6 +4,17 @@ A weekly n8n workflow that turns the public [Books to Scrape](https://books.tosc
 
 **Verified on the original deployment:** The first regular scheduled cycle took about 34 minutes. It read back and matched **1,000 books across 50 listing pages**, with **zero duplicate records and zero failed URLs**. Two descriptions were blank on the source and were preserved as blank. Because the practice site is static, a separate edited-copy test demonstrated one addition, one removal, and one price change.
 
+## Live dashboard
+
+[Open the Catalogue Monitor dashboard](https://zxy-catalogue-dashboard.vercel.app/). No sign-in is needed to browse the latest run or try the demo.
+
+- **Workflow runs:** See the latest scan status, verified book count, and weekly schedule.
+- **Catalogue:** Search, filter, sort, save books to a local watchlist, or export the filtered results as CSV.
+- **AI review and evidence:** See saved category suggestions, confidence, reasons, and validation results.
+- **Change lab:** Use **Run demo** for a quick preview, or choose your own test changes in **Change lab**. It shows how a new title, a removal, or a price change would be flagged without changing the saved catalogue.
+
+The dashboard is an optional companion. It connects to a separate workflow and workbook, not the original assessment setup. Only the operator can start a real scan; the public demo runs in the browser. This repository contains the sanitized assessment export, not the hosted dashboard's configuration.
+
 ## How it works
 
 1. **Discover**: Follow the site's pagination and validate the number of unique product URLs against the advertised count.
